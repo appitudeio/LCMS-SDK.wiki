@@ -1,11 +1,3 @@
-# Table of Contents
-1. [Redirect](#Redirect)
-2. [Request](#Request)
-3. [Response](#Response)
-4. [Route](#Route)
-5. [Node](#Node)
-***
-
 # Redirect
 Redirects to given Url, Route or something else.
 
